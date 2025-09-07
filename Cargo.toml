@@ -1,0 +1,10 @@
+[package]
+name = "guardian"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sha2 = "0.10.8"
+serde = {version = "1.0", features = ["derive"]}
+serde_json = "1.0.114"
+walkdir = "2.4.0"
